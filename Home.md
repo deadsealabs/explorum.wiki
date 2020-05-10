@@ -1,1 +1,1 @@
-Welcome to the explorum wiki!
+The goal of project ExploRum is to design the first open-source Martian-like terrain for exploring and navigating the complex terrain of Wadi Rum, Jordan. 
